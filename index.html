@@ -419,6 +419,11 @@
 
   /* ---------- SECTION SHELL ---------- */
   section{padding:84px 0;}
+  .quiz-banner{background:var(--gold);color:var(--white);padding:10px 0;}
+  .quiz-banner .wrap{display:flex;align-items:center;justify-content:center;gap:8px 18px;flex-wrap:wrap;text-align:center;}
+  .quiz-banner-text{font-size:1rem;line-height:1.35;}
+  .quiz-banner-btn{background:var(--white);color:var(--ink);font-weight:700;text-decoration:none;padding:8px 18px;border-radius:6px;white-space:nowrap;}
+  .quiz-banner-btn:hover,.quiz-banner-btn:focus{background:var(--ink);color:var(--white);}
   .quiz-band{background:var(--gold);color:var(--white);padding:28px 0;}
   .quiz-band .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px 32px;flex-wrap:wrap;}
   .quiz-band h2{color:var(--white);font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 4px;}
@@ -634,6 +639,14 @@
 <body>
 <a href="#top" class="skip-link">Skip to main content</a>
 
+<!-- COASTAL VIBE QUIZ BANNER (top of page) -->
+<aside class="quiz-banner" id="quiz" aria-label="Coastal Vibe Quiz">
+  <div class="wrap">
+    <span class="quiz-banner-text"><strong>What&rsquo;s Your Coastal Vibe?</strong> Find the coastal town that fits your lifestyle and budget &mdash; takes about a minute.</span>
+    <a class="quiz-banner-btn" href="https://www.mangroverealty.com/coastal-vibe-quiz/?utm_source=damaracohncom&amp;utm_medium=website&amp;utm_campaign=coastal_vibe_quiz" target="_blank" rel="noopener">Take the 1-Minute Quiz &rarr;</a>
+  </div>
+</aside>
+
 <header>
   <div class="top-bar">
     <a href="tel:+15616374559">Call (561) 637-4559</a><span class="top-bar-sep">&middot;</span><a href="sms:+15616374559">Text (561) 637-4559</a>
@@ -746,17 +759,6 @@
       <span class="item">Investment &amp; Commercial Real Estate Advisory</span>
     </div>
   </div>
-
-  <!-- COASTAL VIBE QUIZ -->
-  <section class="quiz-band" id="quiz" aria-label="Coastal Vibe Quiz">
-    <div class="wrap">
-      <div>
-        <h2>What's Your Coastal Vibe?</h2>
-        <p>Five quick questions to find the coastal town that fits your lifestyle and budget. Takes about a minute.</p>
-      </div>
-      <a class="btn btn-lg" href="https://www.mangroverealty.com/coastal-vibe-quiz/?utm_source=damaracohncom&amp;utm_medium=website&amp;utm_campaign=coastal_vibe_quiz" target="_blank" rel="noopener">Take the 1-Minute Quiz &rarr;</a>
-    </div>
-  </section>
 
   <!-- CITIES / CORRIDOR -->
   <section class="cities" id="cities">
