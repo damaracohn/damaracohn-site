@@ -300,4 +300,18 @@
       <video:uploader info="https://www.youtube.com/@DamaraCohn">Damara Cohn</video:uploader>
     </video:video>
   </url>
+  <url>
+    <loc>https://damaracohn.com/delray-beach-country-clubs</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/fOIqQshAbgU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Seagate, Delray Beach - Beach Club and Golf Living</video:title>
+      <video:description>Damara Cohn on Seagate Country Club in Delray Beach, with golf on the west side of town and a beach club on the east side.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/fOIqQshAbgU</video:player_loc>
+      <video:duration>21</video:duration>
+      <video:publication_date>2026-09-08T05:02:14-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+      <video:uploader info="https://www.youtube.com/@DamaraCohn">Damara Cohn</video:uploader>
+    </video:video>
+  </url>
 </urlset>
