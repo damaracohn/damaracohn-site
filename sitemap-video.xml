@@ -340,7 +340,7 @@
     </video:video>
   </url>
   <url>
-    <loc>https://damaracohn.com/delray-beach</loc>
+    <loc>https://damaracohn.com/videos/moving-to-delray-beach</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/gT7KE2iV6gE/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Moving to Delray Beach, Florida: What to Know Before You Buy (Local Broker's Guide)</video:title>
@@ -348,6 +348,20 @@
       <video:player_loc>https://www.youtube.com/embed/gT7KE2iV6gE</video:player_loc>
       <video:duration>564</video:duration>
       <video:publication_date>2026-11-24T07:00:00-05:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+      <video:uploader info="https://www.youtube.com/@DamaraCohn">Damara Cohn</video:uploader>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://damaracohn.com/videos/boca-raton-home-buyers-guide</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/TuiUhm5lIhM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Boca Raton, Florida Home Buyer's Guide: Neighborhoods, HOA Fees and Country Clubs Explained</video:title>
+      <video:description>Damara Cohn answers 16 questions home buyers ask about Boca Raton, Florida: what $500,000 to $3 million buys, country clubs, mandatory buy-ins, HOA fees, new condo towers and deal breakers.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/TuiUhm5lIhM</video:player_loc>
+      <video:duration>413</video:duration>
+      <video:publication_date>2026-12-08T10:35:00-05:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
       <video:uploader info="https://www.youtube.com/@DamaraCohn">Damara Cohn</video:uploader>
