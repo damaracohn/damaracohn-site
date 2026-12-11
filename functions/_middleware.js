@@ -22,6 +22,11 @@ const GUIDES_AND_ANSWERS_HTML = `
 <li><a href="/waterfront-and-boating-home-buying-guide-delray-beach-boynton-beach">Waterfront and Boating Home Buying Guide</a></li>
 <li><a href="/selling-your-home-in-delray-beach-and-boca-raton">Selling Your Home in Delray Beach and Boca Raton</a></li>
 <li><a href="/delray-beach-vs-boca-raton-vs-boynton-beach">Delray Beach vs Boca Raton vs Boynton Beach</a></li>
+<li><a href="/condo-buying-in-delray-beach-and-boca-raton-questions-answered">Buying a Condo: 11 Questions</a></li>
+<li><a href="/is-now-a-good-time-to-buy-in-delray-beach-prices-and-market">Is Now a Good Time to Buy in Delray?</a></li>
+<li><a href="/things-to-do-in-delray-beach-locals-guide">Things to Do in Delray Beach</a></li>
+<li><a href="/boca-raton-home-buyer-questions-answered">Boca Raton Buyer Questions</a></li>
+<li><a href="/ocean-ridge-hypoluxo-island-lantana-lake-worth-beach-buyer-guide">Ocean Ridge, Hypoluxo, Lantana, Lake Worth</a></li>
 <li class="sub-label" role="presentation">Taxes, Insurance &amp; Downsizing</li>
 <li><a href="/how-much-are-property-taxes-in-palm-beach-county">Property Taxes in Palm Beach County</a></li>
 <li><a href="/how-does-save-our-homes-portability-work">Save Our Homes Portability</a></li>
