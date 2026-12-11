@@ -16,6 +16,12 @@ const GUIDES_AND_ANSWERS_HTML = `
 <li><a href="/coastal-insider-guide">Coastal Insider Guide</a></li>
 <li><a href="/listing-playbook">Listing Playbook</a></li>
 <li><a href="/the-real-delray-beach-guide">The Real Delray Beach Guide</a></li>
+<li class="sub-label" role="presentation">Video Q&amp;A Guides</li>
+<li><a href="/what-to-check-before-buying-a-home-in-south-florida">What to Check Before You Buy in Delray Beach or Boca Raton</a></li>
+<li><a href="/how-to-win-an-offer-in-delray-beach-and-boca-raton">How to Win an Offer in Delray Beach and Boca Raton</a></li>
+<li><a href="/waterfront-and-boating-home-buying-guide-delray-beach-boynton-beach">Waterfront and Boating Home Buying Guide</a></li>
+<li><a href="/selling-your-home-in-delray-beach-and-boca-raton">Selling Your Home in Delray Beach and Boca Raton</a></li>
+<li><a href="/delray-beach-vs-boca-raton-vs-boynton-beach">Delray Beach vs Boca Raton vs Boynton Beach</a></li>
 <li class="sub-label" role="presentation">Taxes, Insurance &amp; Downsizing</li>
 <li><a href="/how-much-are-property-taxes-in-palm-beach-county">Property Taxes in Palm Beach County</a></li>
 <li><a href="/how-does-save-our-homes-portability-work">Save Our Homes Portability</a></li>
