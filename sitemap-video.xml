@@ -1329,4 +1329,18 @@
       <video:publication_date>2026-08-18T09:00:00-04:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://damaracohn.com/videos/cost-of-owning-a-home-palm-beach-county</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/oZ0btR-bNnE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>What It Costs to Own a Home in Palm Beach County, Florida: Taxes, Insurance and Fees Explained</video:title>
+      <video:description>Damara Cohn answers 14 questions about the cost of owning a home in Palm Beach County, Florida: property taxes, the homestead exemption, Save Our Homes portability, homeowners and flood insurance, HOA fees, utility costs and closing costs.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/oZ0btR-bNnE</video:player_loc>
+      <video:duration>305</video:duration>
+      <video:publication_date>2026-12-15T07:00:00-05:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+      <video:uploader info="https://www.youtube.com/@DamaraCohn">Damara Cohn</video:uploader>
+    </video:video>
+  </url>
 </urlset>
