@@ -4,7 +4,7 @@
 //
 // To add a new guide or answer page: add one <li> below (in the right spot)
 // and commit this file. No other page on the site needs to change, and no
-// separate Cloudflare dashboard step is needed — Pages auto-deploys this
+// separate Cloudflare dashboard step is needed: Pages auto-deploys this
 // file the same way it deploys the HTML pages.
 //
 // This runs server-side (at Cloudflare's edge) before the response reaches
