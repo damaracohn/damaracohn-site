@@ -1343,4 +1343,17 @@
       <video:uploader info="https://www.youtube.com/@DamaraCohn">Damara Cohn</video:uploader>
     </video:video>
   </url>
+  <url>
+    <loc>https://damaracohn.com/moving-to-south-florida-timeline</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/K2aF7Dr5GxY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Should You Rent First or Buy Immediately When Relocating to South Florida?</video:title>
+      <video:description>In most cases, buying sooner serves you better: you stop paying someone else's mortgage, start building equity right away, and skip the cost and hassle of moving twice.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/K2aF7Dr5GxY</video:player_loc>
+      <video:publication_date>2026-07-09T06:48:52-07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+      <video:uploader info="https://www.youtube.com/@DamaraCohn">Damara Cohn</video:uploader>
+    </video:video>
+  </url>
 </urlset>
