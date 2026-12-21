@@ -35,6 +35,7 @@ const GUIDES_AND_ANSWERS_HTML = `
 <li><a href="/how-to-lower-homeowners-insurance-in-florida">How to Lower Homeowners Insurance</a></li>
 <li><a href="/should-i-sell-my-house-and-buy-a-condo-in-florida">Should I Sell My House and Buy a Condo?</a></li>
 <li class="sub-label" role="presentation">Relocation Guides</li>
+<li><a href="/moving-to-palm-beach-county-florida">Moving to Palm Beach County: Start Here</a></li>
 <li><a href="/moving-from-california-to-delray-beach">Moving from California to Delray Beach</a></li>
 <li><a href="/moving-from-chicago-illinois-to-delray-beach">Moving from Chicago &amp; Illinois to Delray Beach</a></li>
 <li><a href="/moving-from-connecticut-to-delray-beach">Moving from Connecticut to Delray Beach</a></li>
